@@ -32,7 +32,7 @@ namespace DotNetProject.WebApi.Features.Tmdb
             _config = config;
             _db = db;
             _logger = logger;
-            _apiKey = _config["TmdbApiKey"] ?? "c0291e5cfbe661f1c243a056a00c6d7a";
+            _apiKey = _config["TmdbApiKey"] ?? "17ff2e4f332eb433b1dfc05d7b30757d";
         }
 
         public async Task<TmdbLookupResponse<List<TmdbSearchResultDto>>> SearchMovieSuggestionsAsync(
